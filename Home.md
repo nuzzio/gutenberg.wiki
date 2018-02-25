@@ -1,8 +1,4 @@
-# Notes on Gutenberg
+# Table of Contents
 
-### Current Markdown State
-
-
-
-### Future Markdown State
+### [Notes on Gutenberg](notes-on-gutenberg)
 
